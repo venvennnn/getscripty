@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 64" fill="none" role="img" aria-label="Scripty">
+  <rect x="8" y="14" width="36" height="28" rx="4" stroke="#1E2D3D" stroke-width="2"/>
+  <path d="M8 24h36" stroke="#1E2D3D" stroke-width="2"/>
+  <path d="M15 14.5 20 23.5M23 14.5 28 23.5M31 14.5 36 23.5" stroke="#1E2D3D" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M18 32.5 22.2 36.8 32.5 26" stroke="#4A7BA6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="56" y="44" fill="#1E2D3D" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="600">Scripty</text>
+</svg>

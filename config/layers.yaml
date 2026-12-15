@@ -1,0 +1,32 @@
+layers:
+  - id: A
+    title: Entity and product lock
+    implemented: false
+  - id: B
+    title: On-screen text stability
+    implemented: false
+  - id: C
+    title: Voiceover, captions, script, and claims
+    implemented: false
+  - id: D
+    title: Platform pre-flight
+    implemented: false
+  - id: E
+    title: Lighting and colour jump
+    implemented: false
+
+coming_later:
+  - id: physics
+    title: Physics and clipping
+  - id: one_eighty
+    title: 180-degree rule
+  - id: lens_grain
+    title: Lens and grain matching
+  - id: room_tone
+    title: Room-tone continuity
+  - id: lip_sync
+    title: Lip-sync scoring
+  - id: geometry
+    title: 3D and depth geometry
+  - id: likeness
+    title: Celebrity likeness

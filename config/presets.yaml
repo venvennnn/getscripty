@@ -1,0 +1,15 @@
+# Presets only choose which layers are selected. They do not change thresholds
+# and they do not produce findings.
+presets:
+  - id: product_ad
+    label: Product ad
+    description: Selects every v1 layer. The checks themselves do not run until they are implemented.
+    layers: [A, B, C, D, E]
+  - id: anime_short
+    label: Anime short
+    description: Selects entity lock, on-screen text, claims text, and lighting. Platform pre-flight stays off until you turn it on. Checks do not run until they are implemented.
+    layers: [A, B, C, E]
+  - id: narrative_film
+    label: Narrative film
+    description: Selects entity lock, on-screen text, and lighting. Checks do not run until they are implemented.
+    layers: [A, B, E]
