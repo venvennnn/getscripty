@@ -1,0 +1,34 @@
+# Placeholder thresholds. Nothing in Milestone 1 reads these numbers to flag a video.
+# calibrated stays false until eval/run.py writes a real eval run id.
+version: 0
+calibrated: false
+eval_run_id: null
+note: >
+  Uncalibrated placeholders. Checks are not implemented, and these values are
+  not applied. Do not treat a number here as a measured default.
+checks:
+  A:
+    calibrated: false
+    similarity_min: null
+    min_low_frames: null
+  B:
+    calibrated: false
+    edit_distance_min: null
+    ocr_confidence_floor: null
+  C:
+    calibrated: false
+    # Spec starting point only. Not calibrated, and not applied.
+    caption_lag_ms: 300
+    calibrated_caption_lag: false
+  D:
+    calibrated: false
+  E:
+    calibrated: false
+    jump_min: null
+verdict:
+  calibrated: false
+  warning_count_for_fix_first: null
+salience:
+  calibrated: false
+  # Documented shape only. Weights are not set, and salience is not computed.
+  formula: "f(screen_time, area_fraction, centrality, on_main_subject)"

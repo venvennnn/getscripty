@@ -1,0 +1,29 @@
+id: google_ads
+label: Google Ads
+source_url: null
+last_verified: null
+rules:
+  - id: aspect_ratio
+    title: Allowed aspect ratios
+    value: null
+    source_url: null
+    last_verified: null
+    note: "TODO: verify against the platform's current advertising specifications. This value is unset, so the rule is not checkable."
+  - id: max_duration
+    title: Maximum duration
+    value: null
+    source_url: null
+    last_verified: null
+    note: "TODO: verify against the platform's current advertising specifications. This value is unset, so the rule is not checkable."
+  - id: caption_safe_zone
+    title: Caption safe zone
+    value: null
+    source_url: null
+    last_verified: null
+    note: "TODO: verify against the platform's current advertising specifications. This value is unset, so the rule is not checkable."
+  - id: ai_disclosure
+    title: AI-generated content label required
+    value: null
+    source_url: null
+    last_verified: null
+    note: "TODO: verify against the platform's current advertising specifications. This value is unset, so the rule is not checkable."

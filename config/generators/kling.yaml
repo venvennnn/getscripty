@@ -1,0 +1,21 @@
+id: kling
+label: Kling
+templates:
+  - id: fix_prompt
+    title: Fix prompt
+    body: null
+    source_url: null
+    last_verified: null
+    note: "TODO: verify prompt syntax against the generator's current documentation. No template text is invented here."
+  - id: negative
+    title: Negative terms
+    body: null
+    source_url: null
+    last_verified: null
+    note: "TODO: verify prompt syntax against the generator's current documentation. No template text is invented here."
+  - id: ssml
+    title: Provider SSML variant
+    body: null
+    source_url: null
+    last_verified: null
+    note: "TODO: verify prompt syntax against the generator's current documentation. No template text is invented here."

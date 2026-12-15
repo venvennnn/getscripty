@@ -1,0 +1,11 @@
+{
+  "name": "scripty",
+  "private": true,
+  "packageManager": "pnpm@10.33.4",
+  "scripts": {
+    "dev": "pnpm --filter @scripty/web dev",
+    "lint": "pnpm --filter @scripty/web lint",
+    "typecheck": "pnpm --filter @scripty/web typecheck",
+    "build": "pnpm --filter @scripty/web build"
+  }
+}

@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-image: url("/bg/landscape.jpg");
+  --ink: #1e2d3d;
+}
+
+body {
+  min-height: 100vh;
+  color: var(--ink);
+  background-color: #c5d0cb;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background-image: var(--bg-image);
+  background-size: cover;
+  background-position: center;
+}
+
+.panel {
+  background: rgba(250, 248, 243, 0.8);
+  backdrop-filter: blur(18px) saturate(1.1);
+  -webkit-backdrop-filter: blur(18px) saturate(1.1);
+  border-radius: 24px;
+  box-shadow: 0 12px 32px rgba(30, 40, 60, 0.1);
+}
+
+:focus-visible {
+  outline: 2px solid #1e2d3d;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
